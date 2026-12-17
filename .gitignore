@@ -1,0 +1,20 @@
+# 密钥与本地配置（绝不提交）
+.env
+.env.local
+
+# 向量索引缓存（本地自动重建）
+index/
+*.pkl
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

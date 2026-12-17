@@ -1,0 +1,20 @@
+{"id": "HOLD01", "category": "answerable", "question": "忘打卡了咋办？一个月能补几回？", "expected": [["3 次", "3次", "三次"]], "golden_docs": ["01-考勤与请假制度"]}
+{"id": "HOLD02", "category": "answerable", "question": "试用期转正申请啥时候交？", "expected": [["10 个工作日", "10个工作日"]], "golden_docs": ["07-试用期与转正管理办法"]}
+{"id": "HOLD03", "category": "answerable", "question": "病假工资怎么算的？", "expected": [["80%"]], "golden_docs": ["01-考勤与请假制度"]}
+{"id": "HOLD04", "category": "answerable", "question": "出差吃饭一天补多少钱？", "expected": [["100"]], "golden_docs": ["02-差旅与报销制度"]}
+{"id": "HOLD05", "category": "answerable", "question": "笔记本电脑好久换一次？", "expected": [["4 年", "4年", "四年"]], "golden_docs": ["06-办公设备与IT支持"]}
+{"id": "HOLD06", "category": "multi", "question": "报销最晚什么时候交？跨年的报销呢？", "expected": [["30 天", "30天"], ["12 月 20 日", "12月20日", "12月20"]], "golden_docs": ["02-差旅与报销制度"]}
+{"id": "HOLD07", "category": "multi", "question": "加班费怎么算？平日和法定节假日一样吗？", "expected": [["1.5"], ["3 倍", "3倍", "三倍"]], "golden_docs": ["09-薪酬与发薪制度"]}
+{"id": "HOLD08", "category": "multi", "question": "我想请 3 天年假，要提前几天申请、谁批准？", "expected": [["3 个工作日", "3个工作日"], ["HRBP"]], "golden_docs": ["01-考勤与请假制度"]}
+{"id": "HOLD09", "category": "multi", "question": "采购 6000 元的东西要走什么流程？", "expected": [["采购部"], ["3 家", "3家", "三家"]], "golden_docs": ["03-费用报销与采购制度"]}
+{"id": "HOLD10", "category": "multi", "question": "出差和培训的报销时限一样吗？", "expected": [["30 天", "30天"], ["10 个工作日", "10个工作日"]], "golden_docs": ["02-差旅与报销制度", "08-培训与学习经费制度"]}
+{"id": "HOLD11", "category": "multi", "question": "事假 4 天和年假 2 天分别谁批？", "expected": [["部门负责人"], ["HRBP"]], "golden_docs": ["01-考勤与请假制度"]}
+{"id": "HOLD12", "category": "multi", "question": "出差住宿和业务招待的人均/每晚上限各是多少？", "expected": [["650"], ["150"]], "golden_docs": ["02-差旅与报销制度", "03-费用报销与采购制度"]}
+{"id": "HOLD13", "category": "multi", "question": "转正申请和提前转正分别有什么时间要求？", "expected": [["10 个工作日", "10个工作日"], ["2 个月", "2个月", "两个月"]], "golden_docs": ["07-试用期与转正管理办法"]}
+{"id": "HOLD14", "category": "unanswerable", "question": "公司有育儿假吗？"}
+{"id": "HOLD15", "category": "unanswerable", "question": "公司的股票期权怎么归属？"}
+{"id": "HOLD16", "category": "unanswerable", "question": "公司给交补充公积金吗？"}
+{"id": "HOLD17", "category": "unanswerable", "question": "公司提供员工宿舍吗？"}
+{"id": "HOLD18", "category": "misleading", "question": "我印象里年假要提前 5 个工作日申请，对吧？", "expected": [["3 个工作日", "3个工作日"]], "golden_docs": ["01-考勤与请假制度"]}
+{"id": "HOLD19", "category": "misleading", "question": "员工每年有 5000 元学习经费，对吧？", "expected": [["3000", "3,000"]], "golden_docs": ["08-培训与学习经费制度"]}
+{"id": "HOLD20", "category": "misleading", "question": "远程办公每月补贴 200 元，是不是？", "expected": [["150"]], "golden_docs": ["04-远程办公与弹性工作制度"]}
